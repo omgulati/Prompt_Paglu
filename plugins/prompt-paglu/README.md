@@ -6,4 +6,8 @@ In a new Codex chat, choose **Prompt Paglu** from the skill picker or ask it a q
 
 The plugin contains local skill instructions and reference files. Paste the generated prompt into the destination tool when you are ready to run it. Setup and [update instructions](https://github.com/omgulati/Prompt_Paglu#update) are in the GitHub repository.
 
-Prompt Paglu is adapted from [Prompt Master](https://github.com/nidhinjs/prompt-master). The original MIT license and copyright notice are in [LICENSE](LICENSE).
+Om Gulati's original software and documentation contributions to Prompt Paglu are available under the MIT License. [License](LICENSE)
+
+Prompt Paglu includes material adapted from Prompt Master. The upstream MIT license and copyright notice are included here. [Third-party notices](THIRD_PARTY_NOTICES.md) · [Prompt Master](https://github.com/nidhinjs/prompt-master)
+
+The Prompt Paglu mascot and branding are separate assets.

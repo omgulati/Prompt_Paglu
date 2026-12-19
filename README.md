@@ -39,6 +39,10 @@ codex plugin add prompt-paglu@prompt-paglu-marketplace
 codex plugin list --marketplace prompt-paglu-marketplace
 ```
 
+### What changed in 1.1.2
+
+- Clarified copyright for original contributions and included the upstream MIT notice separately.
+
 ### What changed in 1.1.1
 
 - Restored the original PNG mascot for the plugin icon.
@@ -53,4 +57,8 @@ codex plugin list --marketplace prompt-paglu-marketplace
 
 For a bug report, share the target tool, expected behavior, and a sanitized example in [GitHub Issues](https://github.com/omgulati/Prompt_Paglu/issues).
 
-Prompt Paglu adapts and extends [Prompt Master](https://github.com/nidhinjs/prompt-master). The upstream MIT license and copyright notice are included in [LICENSE](LICENSE) and in the [distributed plugin](plugins/prompt-paglu/LICENSE). The Prompt Paglu mascot and branding are separate assets.
+Om Gulati's original software and documentation contributions to Prompt Paglu are available under the MIT License. [License](LICENSE)
+
+Prompt Paglu includes material adapted from Prompt Master. Its original MIT license and copyright notice are included in the repository and the distributed plugin. [Third-party notices](THIRD_PARTY_NOTICES.md) · [Prompt Master](https://github.com/nidhinjs/prompt-master)
+
+The Prompt Paglu mascot and branding are separate assets.

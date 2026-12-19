@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "prompt-paglu",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "description": "Create, improve, adapt, and audit prompts for chat, coding, image, video, voice, and automation tools.",
   "author": {
     "name": "Om Gulati"
