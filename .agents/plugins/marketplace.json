@@ -1,0 +1,20 @@
+{
+  "name": "prompt-paglu-marketplace",
+  "interface": {
+    "displayName": "Prompt Paglu"
+  },
+  "plugins": [
+    {
+      "name": "prompt-paglu",
+      "source": {
+        "source": "local",
+        "path": "./plugins/prompt-paglu"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

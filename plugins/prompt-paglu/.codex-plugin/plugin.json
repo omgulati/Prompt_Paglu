@@ -1,0 +1,22 @@
+{
+  "name": "prompt-paglu",
+  "version": "1.0.1",
+  "description": "A practical prompt-engineering assistant that creates, fixes, adapts, and audits prompts for AI, coding, image, video, voice, and workflow tools.",
+  "interface": {
+    "capabilities": [
+      "Reasoning"
+    ],
+    "category": "Productivity",
+    "displayName": "Prompt Paglu",
+    "developerName": "Om Gulati",
+    "shortDescription": "Create sharper AI prompts",
+    "longDescription": "Turn rough ideas into clear, efficient, tool-specific prompts. Prompt Paglu can create prompts from scratch, improve weak prompts, adapt prompts between tools, and decompile complex prompts. It asks only essential clarifying questions, protects credentials, avoids requests for hidden reasoning, and uses verified current documentation when model-specific details matter.",
+    "defaultPrompt": [
+      "Create a precise, ready-to-use prompt for my target AI tool. Ask only essential questions before drafting.",
+      "Improve this prompt for clarity, accuracy, and token efficiency: [paste prompt]",
+      "Adapt this prompt from its original tool to a different AI tool while preserving its intent."
+    ],
+    "composerIcon": "./assets/logo.jpg",
+    "logo": "./assets/logo.jpg"
+  }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Prompt Paglu"
+  short_description: "Create sharper AI prompts"
+  default_prompt: "Help me create or improve a prompt for my target AI tool."
