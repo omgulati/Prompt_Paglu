@@ -1,4 +1,4 @@
 interface:
   display_name: "Prompt Paglu"
-  short_description: "Create sharper AI prompts"
-  default_prompt: "Help me create or improve a prompt for my target AI tool."
+  short_description: "Write better AI prompts"
+  default_prompt: "Use $prompt-paglu to turn my idea into a prompt I can paste into my chosen AI tool."

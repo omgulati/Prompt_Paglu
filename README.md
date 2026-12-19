@@ -1,50 +1,52 @@
 # Prompt Paglu
 
 <p align="center">
-  <img src="plugins/prompt-paglu/assets/logo.jpg" alt="Prompt Paglu mascot" width="220">
+  <img src="plugins/prompt-paglu/assets/logo.jpg" alt="Prompt Paglu mascot" width="180">
 </p>
 
-**A practical prompt-engineering assistant for Codex and other AI tools.**
-
-Prompt Paglu turns rough ideas into clear, efficient, tool-specific prompts. It can create prompts from scratch, improve weak prompts, adapt prompts between tools, and decompile complex prompts.
+Prompt Paglu is a Codex plugin for writing, improving, and adapting prompts. Give it a rough idea or a draft and tell it which AI tool you plan to use.
 
 ## Install in Codex
 
-In a terminal with Codex CLI installed, run:
+Run these commands in a terminal with the Codex CLI installed.
 
-```bash
-codex plugin marketplace add omgulati/PROMPT-MASTER-
+```sh
+codex plugin marketplace add omgulati/Prompt_Paglu
+codex plugin add prompt-paglu@prompt-paglu-marketplace
+codex plugin list --marketplace prompt-paglu-marketplace
 ```
 
-Then open Codex, run `/plugins`, choose **Prompt Paglu** from this marketplace, and select **Install**.
+You can also open `/plugins` in Codex after adding the marketplace and install **Prompt Paglu** there. Start a new Codex chat after installing. This repository distributes Prompt Paglu through a GitHub-hosted Codex marketplace.
 
-To inspect or refresh the marketplace later:
+## Try it
 
-```bash
-codex plugin marketplace list
+In a new chat, select **Prompt Paglu** from the skill picker or start with one of these requests.
+
+| Goal | Example |
+| --- | --- |
+| Create a prompt | “Write a ChatGPT prompt that turns lecture notes into a 10-question quiz with an answer key.” |
+| Improve a prompt | “Improve this video prompt for Runway. Keep it as one continuous shot. [Paste draft.]” |
+| Adapt a prompt | “Adapt this Midjourney prompt for ChatGPT image generation and preserve the composition. [Paste draft.]” |
+| Audit a prompt | “Audit this Codex prompt. Tell me where the agent might make the wrong changes. [Paste draft.]” |
+
+Prompt Paglu produces prompt text and guidance. You paste the result into the destination tool and run it there.
+
+## Update
+
+```sh
 codex plugin marketplace upgrade prompt-paglu-marketplace
+codex plugin add prompt-paglu@prompt-paglu-marketplace
+codex plugin list --marketplace prompt-paglu-marketplace
 ```
 
-## What it does
+### What changed in 1.1.0
 
-- Create a ready-to-use prompt from a rough idea.
-- Improve or debug an existing prompt.
-- Adapt prompts between AI tools while preserving intent.
-- Decompile, simplify, or split complex prompts.
-- Add scope, acceptance criteria, safety boundaries, and verification for agentic coding tasks.
-- Cover LLMs, coding agents, image/video generation, voice, and workflow automation tools.
+- Requests with enough context can go straight to a draft. Tool-specific questions appear when the answer changes the result.
+- Prompt audits, adaptations, and splits each have a clear output format, with separate guidance for references, voice, and workflow prompts.
+- Tool settings belong in a short setup note. Pasted prompts are treated as material to review, and credentials are redacted.
 
-Prompt Paglu generates prompts and guidance; it does not connect to or execute third-party AI services by itself.
+## Feedback and licensing
 
-## Repository layout
+For a bug report, share the target tool, expected behavior, and a sanitized example in [GitHub Issues](https://github.com/omgulati/Prompt_Paglu/issues).
 
-- `.agents/plugins/marketplace.json` — Codex marketplace catalog.
-- `plugins/prompt-paglu/plugin.json` — portable plugin manifest.
-- `plugins/prompt-paglu/skills/prompt-paglu/` — Prompt Paglu skill and references.
-- `plugins/prompt-paglu/assets/logo.jpg` — mascot branding.
-
-## Credits and license
-
-Prompt Paglu is an adapted and extended package based on [nidhinjs/prompt-master](https://github.com/nidhinjs/prompt-master), distributed under the MIT License. The upstream copyright and license notice are retained in [LICENSE](LICENSE).
-
-Prompt Paglu's branding and mascot are separate assets.
+Prompt Paglu adapts and extends [Prompt Master](https://github.com/nidhinjs/prompt-master). The upstream MIT license and copyright notice are included in [LICENSE](LICENSE) and in the [distributed plugin](plugins/prompt-paglu/LICENSE). The Prompt Paglu mascot and branding are separate assets.

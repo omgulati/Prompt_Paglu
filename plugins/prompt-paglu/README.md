@@ -1,19 +1,9 @@
 # Prompt Paglu
 
-A Codex plugin that packages the Prompt Paglu prompt-engineering skill.
+Prompt Paglu is a Codex skill for creating, improving, auditing, splitting, and adapting prompts for AI assistants, coding agents, image and video tools, voice tools, and automation platforms.
 
-## Capabilities
+In a new Codex chat, choose **Prompt Paglu** from the skill picker or ask it a question such as “Improve this Codex prompt, keeping its file scope and acceptance checks. [Paste draft.]”
 
-- Create production-ready, tool-specific prompts.
-- Improve, debug, adapt, and decompile prompts.
-- Support coding agents, LLMs, image/video tools, voice tools, and workflow platforms.
+The plugin contains local skill instructions and reference files. Paste the generated prompt into the destination tool when you are ready to run it. Setup and [update instructions](https://github.com/omgulati/Prompt_Paglu#update) are in the GitHub repository.
 
-## Install
-
-Install the `prompt-paglu-marketplace` from the repository root. See the root README for the Codex command.
-
-The plugin uses local skill instructions and reference files. It does not require an MCP server or external API credentials.
-
-## License and upstream attribution
-
-Prompt Paglu is adapted from [nidhinjs/prompt-master](https://github.com/nidhinjs/prompt-master). The upstream MIT License and its original copyright notice are included alongside this plugin in [LICENSE](LICENSE). Retain that notice in redistributions of the adapted upstream material.
+Prompt Paglu is adapted from [Prompt Master](https://github.com/nidhinjs/prompt-master). The original MIT license and copyright notice are in [LICENSE](LICENSE).
