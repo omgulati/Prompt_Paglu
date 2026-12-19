@@ -1,7 +1,7 @@
 # Prompt Paglu
 
 <p align="center">
-  <img src="plugins/prompt-paglu/assets/logo.jpg" alt="Prompt Paglu mascot" width="180">
+  <img src="plugins/prompt-paglu/assets/logo.png" alt="Prompt Paglu mascot" width="180">
 </p>
 
 Prompt Paglu is a Codex plugin for writing, improving, and adapting prompts. Give it a rough idea or a draft and tell it which AI tool you plan to use.
@@ -38,6 +38,10 @@ codex plugin marketplace upgrade prompt-paglu-marketplace
 codex plugin add prompt-paglu@prompt-paglu-marketplace
 codex plugin list --marketplace prompt-paglu-marketplace
 ```
+
+### What changed in 1.1.1
+
+- Restored the original PNG mascot for the plugin icon.
 
 ### What changed in 1.1.0
 
